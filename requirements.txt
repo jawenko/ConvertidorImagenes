@@ -1,0 +1,2 @@
+# Pillow abre y convierte los formatos de imagen usados por la aplicación.
+Pillow>=10.0
